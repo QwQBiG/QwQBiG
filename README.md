@@ -26,8 +26,8 @@ I enjoy building reliable systems and interfaces with a little personality — f
 
 <p>
   <a href="https://github.com/apache/asyncband"><img src="assets/apache-mark.svg" width="38" height="48" align="left" alt="Apache logo" /></a>
-  <strong><a href="https://github.com/apache/asyncband">Apache Asyncband</a></strong> &nbsp; <code>PMC Member</code><br />
-  <sub>Apache Top-Level Project · Async Rust, in good company.</sub>
+  <strong><a href="https://github.com/apache/asyncband">Apache Asyncband</a></strong> &nbsp; <code>PMC</code><br />
+  <sub>Apache Top-Level Project · Async Rust</sub>
 </p>
 
 </td>
